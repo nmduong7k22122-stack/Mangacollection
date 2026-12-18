@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manga Collection</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111116;
+            color: white;
+        }
+
+        header {
+            background: #1c1c25;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #ffcc66;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #aaa;
+        }
+
+        nav {
+            background: #292936;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc66;
+        }
+
+        .container {
+            padding: 30px 5%;
+        }
+
+        .container h2 {
+            color: #ffcc66;
+            margin-bottom: 25px;
+        }
+
+        .manga-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px;
+        }
+
+        .manga {
+            background: #20202a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .manga:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 5px 20px #ffcc6633;
+        }
+
+        .manga img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .manga h3 {
+            padding: 12px 12px 5px;
+            color: #ffcc66;
+        }
+
+        .manga p {
+            padding: 0 12px 15px;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        .about {
+            background: #20202a;
+            margin-top: 40px;
+            padding: 30px;
+            border-radius: 12px;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888;
+            background: #1c1c25;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 MANGA COLLECTION</h1>
+        <p>My Little World of Manga and Stories</p>
+    </header>
+
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#collection">Bộ sưu tập</a>
+        <a href="#about">Giới thiệu</a>
+    </nav>
+
+    <div class="container" id="home">
+
+        <h2>✨ My Favorite Manga</h2>
+
+        <div class="manga-list" id="collection">
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/24243a/ffffff?text=DANDADAN" alt="Dandadan">
+                <h3>DanDaDan</h3>
+                <p>Thể loại: Hành động, siêu nhiên</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/34304a/ffffff?text=ONE+PIECE" alt="One Piece">
+                <h3>One Piece</h3>
+                <p>Thể loại: Phiêu lưu, hành động</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/453044/ffffff?text=DEATH+NOTE" alt="Death Note">
+                <h3>Death Note</h3>
+                <p>Thể loại: Trinh thám, tâm lý</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/253b48/ffffff?text=BLUE+LOCK" alt="Blue Lock">
+                <h3>Blue Lock</h3>
+                <p>Thể loại: Thể thao</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/463a32/ffffff?text=JUJUTSU+KAISEN" alt="Jujutsu Kaisen">
+                <h3>Jujutsu Kaisen</h3>
+                <p>Thể loại: Hành động, giả tưởng</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/303d38/ffffff?text=SPY+X+FAMILY" alt="Spy x Family">
+                <h3>Spy x Family</h3>
+                <p>Thể loại: Hài hước, gia đình</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/44334a/ffffff?text=SAKAMOTO+DAYS" alt="Sakamoto Days">
+                <h3>Sakamoto Days</h3>
+                <p>Thể loại: Hành động, hài hước</p>
+            </div>
+
+            <div class="manga">
+                <img src="https://placehold.co/400x550/354052/ffffff?text=HAIKYUU" alt="Haikyuu">
+                <h3>Haikyuu!!</h3>
+                <p>Thể loại: Thể thao, học đường</p>
+            </div>
+
+        </div>
+
+        <div class="about" id="about">
+            <h2>💗 About My Collection</h2>
+            <p>
+                Welcome to my Manga Collection!
+                This website is a place where I share
+                my favorite manga, amazing stories
+                and unforgettable characters.
+            </p>
+            <p>
+                Manga is not just entertainment.
+                It is a wonderful world full of
+                imagination, emotions and adventures.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Manga Collection | Made with ❤️</p>
+    </footer>
+
+</body>
+</html>
